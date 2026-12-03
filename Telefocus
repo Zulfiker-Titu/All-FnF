@@ -264,10 +264,10 @@ http://103.16.24.4:8083/4.m3u8
 http://bdiptv.us:8880//live/rifat989/01722216989/1278.ts
 #EXTINF:-1 tvg-logo="https://a-sports.tv/assets/img/logo/A-Sports-Logo-final.webp" group-title="SPORTS", A SPORTS 
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8 
-#EXTINF:-1 tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Cricket-2020-logo-250.png" group-title="SPORTS", Sky Sports Cricket 
-http://tv-premium-pro.com/live/wezqqszfr2/i7481xvrdf/579823.m3u8 
-#EXTINF:-1 tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Cricket-2020-logo-250.png" group-title="SPORTS", Sky Sports Cricket [2] 
-http://tv-premium-pro.com/live/wezqqszfr2/i7481xvrdf/579821.m3u8 
+#EXTINF:-1 tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Cricket-2020-logo-250.png" group-title="SPORTS", FS1
+https://tvsen7.aynaott.com/foxsports1/index.m3u8
+#EXTINF:-1 tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Cricket-2020-logo-250.png" group-title="SPORTS", FS2
+https://tvsen7.aynaott.com/foxsports2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD (1)
 https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD (2)
