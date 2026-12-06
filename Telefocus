@@ -166,8 +166,9 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-53 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" group-title="Indian-Bangla",BANGLA+ HD 
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8 
 #EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/44vdhjj6fja02co/CBHD.jpg" group-title="Indian-Bangla",Colors Bangla HD
+http://hottest.pub/live/83EX8RC/1WP2298/34730.ts
 #https://s3.itcnbd.live/server-12/stream/MTI.m3u8
-http://live.balajibroadband.com:3500/live/756.m3u8
+#http://live.balajibroadband.com:3500/live/756.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/BanglaCinema.jpeg/revision/latest?cb=20191207094555" group-title="Indian-Bangla",Colors Bangla Cinema 
 #https://s3.itcnbd.live/server-12/stream/NDc.m3u8
 http://live.balajibroadband.com:3500/live/1657.m3u8
