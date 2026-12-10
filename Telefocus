@@ -51,7 +51,8 @@ https://live200.kravonstreamdelivery.com/live/channel9.m3u8
 https://live200.kravonstreamdelivery.com/live/channel22.m3u8
 #https://tvsen7.aynascope.net/Sports3/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (1)
-https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
+#https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
 #http://103.16.24.4:8083/14.m3u8
 #http://103.151.60.162:2122/play/a030/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (2)
