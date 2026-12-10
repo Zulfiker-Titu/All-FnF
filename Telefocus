@@ -235,11 +235,12 @@ https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports 1 
 http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 #https://s3.itcnbd.live/server-12/stream/Mg.m3u8
-#http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/852142.ts
 #http://bdiptv.us:8880//live/rifat989/01722216989/43.ts 
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports-3 
 http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
 #https://tvsen7.aynaott.com/ssport2hd/tracks-v1a1/mono.ts.m3u8 
+#EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports Khel
+http://103.175.73.12:8080/live/151/151_0.m3u8
 #EXTINF:-1 tvg-logo="https://dtat2ks7dludr.cloudfront.net/spnsportsindia/channel_logos/SONY_SportsTen1_HD.png"group-title="SPORTS",Sony Sports-1 HD 
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
 #http://103.135.253.32:8080/TEN-1/index.m3u8
