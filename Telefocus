@@ -170,7 +170,8 @@ https://drk6xq0vhn.gpcdn.net/hls/ekhon_tv_hd_720/index.m3u8
 #https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
 #https://stream.ottplus.live/live/ekhon_tv_abr/live/ekhon_tv_hd_720/chunks.m3u8
 #EXTINF:-35 tvg-logo="https://www.pngfind.com/pngs/m/162-1620250_asian-tv-bd-logo-hd-png-download.png" group-title="BANGLA",Asian TV 
-https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/asian_tv_720/index.m3u8
+#https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
 #https://mtlivestream.com/hls/asian/ytlive/index.m3u8 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/40/1/anondo-tv-logo-png_seeklogo-407012.png" group-title="BANGLA",Ananda TV 
 https://drk6xq0vhn.gpcdn.net/hls/ananda_tv_720/index.m3u8
