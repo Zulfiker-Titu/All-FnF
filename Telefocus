@@ -42,7 +42,8 @@ https://toffee.sm-monirul-islam-rs.workers.dev/somoy_tv/index.m3u8
 #https://s3.itcnbd.live/server-6/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0yMDU.m3u8
 #https://drk6xq0vhn.gpcdn.net/live/somoy_tv_abr/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/QNeB2KVEvFo1nohp5C6zFva6y2kl8zstDcps2swYmiEKcTQCWUENCJWYUJ24_6ASbG9OkPUjSMQ=s160-c-k-c0x00ffffff-no-rj" group-title="BANGLA",Nagorik TV
-http://dvltv.cc:80//live/Bellal22/Bellal222/955.ts
+https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8
+#http://dvltv.cc:80//live/Bellal22/Bellal222/955.ts
 #https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://files.bikeindex.org/uploads/Us/2749478/medium_logo-xoilacz-tv.jpg" group-title="Sports",xoilac-tv 1
 https://live200.kravonstreamdelivery.com/live/channel5.m3u8
@@ -82,13 +83,15 @@ https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
 #https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8
 #https://stream.ottplus.live/live/independent_tv_abr/index.m3u8
 #EXTINF:-8 tvg-logo="https://www.freekaj.com/assets/images/stock/image/2024/01/14/65a43ac0d1ffc1705261760.jpg" group-title="BANGLA",JAMUNA TV 
-https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8
+#https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
 #https://stream.ottplus.live/live/jamuna_tv_abr/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.jagojobs.com/media/company_logos/2024December/6880-star-news-20241215144514.png" group-title="BANGLA",Star News 
 https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
 #http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/tracks-v1a1/mono.m3u8
 #http://103.135.253.32:8080/Star-News/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/45/1/news24-logo-png_seeklogo-455388.png" group-title="BANGLA",NEWS 24 
+https://drk6xq0vhn.gpcdn.net/hls/news_24_hd_720/index.m3u8
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/DBC_News_logo.png" group-title="BANGLA",DBC News 
 https://playztv-apps.pages.dev/dbc-news/index.m3u8
@@ -170,7 +173,8 @@ https://drk6xq0vhn.gpcdn.net/hls/ekhon_tv_hd_720/index.m3u8
 https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
 #https://mtlivestream.com/hls/asian/ytlive/index.m3u8 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/40/1/anondo-tv-logo-png_seeklogo-407012.png" group-title="BANGLA",Ananda TV 
-https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/ananda_tv_720/index.m3u8
+#https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #http://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://hotjobs.bdjobs.com/jobs/channels/header7a.png" group-title="BANGLA" ,CHANNEL S BD
 https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
