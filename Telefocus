@@ -56,7 +56,8 @@ https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 #http://103.16.24.4:8083/14.m3u8
 #http://103.151.60.162:2122/play/a030/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (2)
-https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-ASH-205/tracks-v1a1/mono.ts.m3u8
+http://hottest.pub/live/83EX8RC/1WP2298/1404538.ts
+#https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-ASH-205/tracks-v1a1/mono.ts.m3u8
 #https://s3.itcnbd.live/server-12/stream/MQ.m3u8
 #http://45.117.61.162/01_Tsports_HD/tracks-v1a1/mono.m3u8
 #http://114.130.57.233:8080/TsportHD/tracks-v1a1/mono.m3u8?token=SkQuhAXZxgBan1
@@ -240,6 +241,8 @@ https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 #https://s3.itcnbd.live/server-12/stream/Mg.m3u8
 #http://bdiptv.us:8880//live/rifat989/01722216989/43.ts 
+#EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports-2
+http://hottest.pub/live/83EX8RC/1WP2298/1404530.ts
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports-3 
 http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
 #https://tvsen7.aynaott.com/ssport2hd/tracks-v1a1/mono.ts.m3u8 
