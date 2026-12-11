@@ -291,7 +291,8 @@ http://103.16.24.4:8083/4.m3u8
 #http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/441307.ts
 http://bdiptv.us:8880//live/rifat989/01722216989/1278.ts
 #EXTINF:-1 tvg-logo="https://a-sports.tv/assets/img/logo/A-Sports-Logo-final.webp" group-title="SPORTS", A SPORTS 
-https://live.msnetworks.net/a-sports/480p.m3u8
+https://tvsen7.aynaott.com/asports-bkp/index.m3u8
+#https://live.msnetworks.net/a-sports/480p.m3u8
 #https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/31/2/fs1-logo-png_seeklogo-314481.png" group-title="SPORTS", FS1
 https://tvsen7.aynaott.com/foxsports1/index.m3u8
