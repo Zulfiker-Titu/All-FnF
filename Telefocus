@@ -290,8 +290,6 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8
 #https://drk6xq0vhn.gpcdn.net/live/ten_5_hd_720/index.m3u8
 #http://103.135.253.32:8080/TEN-5/index.m3u8
 #https://stream.ottplus.live/live/ten_5_hd_abr/live/ten_5_hd_720/chunks.m3u8 
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/8LV8QDNs/Ten-Cricket.png"group-title="SPORTS",Ten Cricket HD 
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
 #EXTINF:-145 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png" group-title="SPORTS",PTV Sports 
@@ -309,6 +307,9 @@ https://tvsen7.aynaott.com/asports-bkp/index.m3u8
 https://tvsen7.aynaott.com/foxsports1/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/fs2-logo-png_seeklogo-522309.png" group-title="SPORTS", FS2
 https://tvsen7.aynaott.com/foxsports2/index.m3u8
+#EXTINF:-1 tvg-logo="https://iconlogovector.com/uploads/images/2025/03/lg-67d80052de144-TSN.webp" group-title="SPORTS", tsn
+
+https://tvsen7.aynaott.com/Sports3/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD (1)
 https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD (2)
