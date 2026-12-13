@@ -69,7 +69,8 @@ http://dvltv.cc:80//live/Bellal22/Bellal222/409.ts
 #http://45.117.61.162/01_Tsports_HD/tracks-v1a1/mono.m3u8
 #http://114.130.57.233:8080/TsportHD/tracks-v1a1/mono.m3u8?token=SkQuhAXZxgBan1
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (3)
-http://103.209.196.22:84/feed1001/index.m3u8
+https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8
+#http://103.209.196.22:84/feed1001/index.m3u8
 #https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8
 #EXTINF:-1 tvg-logo="https://s4.gifyu.com/images/imagea02f4314e761661d.png" group-title="BANGLA",Ekattor TV
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
