@@ -14,6 +14,7 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 #http://198.195.239.50:8095/jalshaMovies/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.pngitem.com/pimgs/m/520-5200384_jalsha-movies-live-tv-hd-png-download.png" group-title="Indian-Bangla",Jalsha Movies HD
+http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
 https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-JALSHA-MOVIES/tracks-v1a1/mono.ts.m3u8
 #https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0zMDM.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HfctHMw3/channels4-profile.jpg" group-title="Indian-Bangla",Zee Bangla Sonar
