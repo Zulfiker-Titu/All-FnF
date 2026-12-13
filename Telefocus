@@ -99,7 +99,8 @@ https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/news_24_hd_720/index.m3u8
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/DBC_News_logo.png" group-title="BANGLA",DBC News 
-https://playztv-apps.pages.dev/dbc-news/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
+#https://playztv-apps.pages.dev/dbc-news/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/37/1/atn-news-logo-png_seeklogo-375970.png" group-title="BANGLA",ATN NEWS
 http://dvltv.cc:80/live/Bellal22/Bellal222/362.ts
 #https://playztv-apps.pages.dev/atn-news/index.m3u8
