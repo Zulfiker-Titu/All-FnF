@@ -260,7 +260,7 @@ https://tvsen5.aynaott.com/espn/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/4/1/espn-2-logo-png_seeklogo-49202.png"group-title="SPORTS",espn 2
 http://178.83.168.219:9000/play/a02q/index.m3u8
 #EXTINF:-1 tvg-logo="https://espnpressroom.com/wp-content/uploads/1/2012/04/ESPN3-Logo.jpg"group-title="SPORTS",espn 3
-https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+http://178.83.168.219:9000/play/a02h/index.m3u8
 #EXTINF:-1 tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/large.ESPN4.png.eb49e6eecab0c1a9e2c758279e2a6784.png"group-title="SPORTS",espn 4
 https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-5-logo-png_seeklogo-522715.png"group-title="SPORTS",espn 5
