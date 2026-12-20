@@ -55,7 +55,8 @@ https://live200.kravonstreamdelivery.com/live/channel21.m3u8
 #EXTINF:-1 tvg-logo="https://files.bikeindex.org/uploads/Us/2749478/medium_logo-xoilacz-tv.jpg" group-title="Sports",xoilac-tv 3
 https://live200.kravonstreamdelivery.com/live/channel25.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (1)
-http://dvltv.cc:80//live/Bellal22/Bellal222/408.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
+#http://dvltv.cc:80//live/Bellal22/Bellal222/408.ts
 #https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 #https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
 #http://103.16.24.4:8083/14.m3u8
@@ -180,7 +181,8 @@ https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd_720/index.m3u8
 #http://116.204.149.16/globaltv/tracks-v1a1/mono.m3u8
 #https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/acZUkF66bm_ut3x__Ut9lCkfc8UXAR-IvsKEqQk_bEgyceypzynXcdR65e9rVnKdGRWsSRRgOg=s160-c-k-c0x00ffffff-no-rj"group-title="BANGLA",Nexus TV 
-https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/nexus_tv_720/index.m3u8
+#https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
 #https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 #https://sm-monirul.top/toffee/play/nexus_tv.m3u8
 #EXTINF:-1 tvg-logo="https://livetv.com.bd/wp-content/uploads/2024/01/ekhon-tv.png"group-title="BANGLA",Ekhon TV 
