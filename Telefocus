@@ -241,10 +241,11 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/in
 https://streams.tangotv.in/RANG/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://rengonitv.com/wp-content/uploads/2024/08/cropped-download__1_-removebg-preview-2.png" group-title="Assamese",Rengoni
 https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/xiy-ceYwGgE81wpg3Tyri2ZTY9VQGczaxJUzWRsX6mFDWoic06NVwbgS2F9pnRwglJE4opWAiQ=s160-c-k-c0x00ffffff-no-rj" group-title="Assamese",Jonack
+https://cdn.pishow.tv/ott/live/10006/master.m3u8
 #EXTINF:-1 tvg-logo="https://pragnews.com/assets/images/general/default.png" group-title="Assamese",Prag News
 https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/MggiA53NIHzkawerQ15tBkGa4ieFk3PdG6qHDwTONq_zt2OL4tLyhGGqjdsomqNJ8oNEW0pHQds=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",NKTV Bangla
-
 https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ou3JhDnH8ChdzRKooH5hGjTRGKpr9dGhi7lv7QW2zgmrnme0HbPKc8qI3yu8ZdI6NZna-CdJFw=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",Zee 24 Ghanta 
 https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
