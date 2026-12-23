@@ -269,13 +269,13 @@ http://bo.ib3mix.com:8080/live/544717401591129601/4828498558606953/876.ts
 #EXTINF:-1 tvg-logo="https://espnpressroom.com/wp-content/uploads/1/2012/04/ESPN3-Logo.jpg"group-title="SPORTS",espn 3
 http://bo.ib3mix.com:8080/live/544717401591129601/4828498558606953/6115.ts
 #EXTINF:-1 tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/large.ESPN4.png.eb49e6eecab0c1a9e2c758279e2a6784.png"group-title="SPORTS",espn 4
-http://178.83.168.219:9000/play/a05o/index.m3u8
+http://201.190.34.254:8001/play/a02y/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-5-logo-png_seeklogo-522715.png"group-title="SPORTS",espn 5
-http://178.83.168.219:9000/play/a06f/index.m3u8
+http://201.190.34.254:8001/play/a041/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-6-logo-png_seeklogo-522717.png"group-title="SPORTS",espn 6
-http://178.83.168.219:9000/play/a01z/index.m3u8
+http://201.190.34.254:8001/play/a02s/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-7-logo-png_seeklogo-522718.png"group-title="SPORTS",espn 7
-http://178.83.168.219:9000/play/a036/index.m3u8
+http://190.97.183.101:8000/play/a06k
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports 1 
 http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 #https://s3.itcnbd.live/server-12/stream/Mg.m3u8
