@@ -263,11 +263,11 @@ https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15f
 #EXTINF:-1 tvg-logo="https://sc-images-prod.s3.eu-central-1.amazonaws.com/logos/3bd2be53-c15c-4d69-9b31-372297a56b06_logo.jpg" group-title="SPORTS", tapmad Live (2) 
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/28/1/espn-logo-png_seeklogo-283139.png"group-title="SPORTS",espn
-https://tvsen5.aynaott.com/espn/index.m3u8
+http://bo.ib3mix.com:8080/live/544717401591129601/4828498558606953/6115.ts
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/4/1/espn-2-logo-png_seeklogo-49202.png"group-title="SPORTS",espn 2
-http://178.83.168.219:9000/play/a02q/index.m3u8
+http://bo.ib3mix.com:8080/live/544717401591129601/4828498558606953/876.ts
 #EXTINF:-1 tvg-logo="https://espnpressroom.com/wp-content/uploads/1/2012/04/ESPN3-Logo.jpg"group-title="SPORTS",espn 3
-http://178.83.168.219:9000/play/a02h/index.m3u8
+http://bo.ib3mix.com:8080/live/544717401591129601/4828498558606953/6115.ts
 #EXTINF:-1 tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/large.ESPN4.png.eb49e6eecab0c1a9e2c758279e2a6784.png"group-title="SPORTS",espn 4
 http://178.83.168.219:9000/play/a05o/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-5-logo-png_seeklogo-522715.png"group-title="SPORTS",espn 5
