@@ -10,9 +10,6 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b8960
 http://bdiptv.us:8880/rifat989/01722216989/77
 #EXTINF:-1 tvg-logo="https://www.zooinfotech.com/wp-content/uploads/2020/01/2-8.jpg" group-title="Indian-Bangla",Zee Bangla HD (3)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-#EXTINF:-1 tvg-logo="https://www.pngitem.com/pimgs/m/520-5200384_jalsha-movies-live-tv-hd-png-download.png" group-title="Indian-Bangla",Jalsha Movies
-https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
-#http://198.195.239.50:8095/jalshaMovies/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.pngitem.com/pimgs/m/520-5200384_jalsha-movies-live-tv-hd-png-download.png" group-title="Indian-Bangla",Jalsha Movies HD
 http://premiumtvs.space:80//live/1Aoen7elp5/IgMJ60tmAa/425.ts
 #http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
@@ -159,7 +156,8 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8
 #https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/tracks-v1a1/mono.m3u8
 #https://box.bbaria.net/Channel9/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Gtvhd.png" group-title="BANGLA",GAZI TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8 
+https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8
+#https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8 
 #EXTINF:-1 tvg-logo="https://www.desh.tv/templates/desh-mob/images/logo.svg" group-title="BANGLA",Desh TV 
 https://drk6xq0vhn.gpcdn.net/hls/desh_tv_480/index.m3u8
 #https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
