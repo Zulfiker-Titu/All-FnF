@@ -75,7 +75,8 @@ http://103.16.24.4:8083/19.m3u8
 #http://103.209.196.22:84/feed1001/index.m3u8
 #https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8
 #EXTINF:-1 tvg-logo="https://s4.gifyu.com/images/imagea02f4314e761661d.png" group-title="BANGLA",Ekattor TV
-https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/ekattor_tv_720/index.m3u8
+#https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 #https://stream.ottplus.live/live/ekattor_tv_abr/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/IyRgumNxkz6o6Z93QOUUiwQBSkTYKOgNiXdxIorynAVA_1XadqUlxR1DtfuhnwVKYxSgarphcQ=s160-c-k-c0x00ffffff-no-rj" group-title="BANGLA",Channel 1
 #https://stream.ottplus.live/live/channel_1_hd_abr/index.m3u8
