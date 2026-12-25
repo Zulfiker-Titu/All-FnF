@@ -273,7 +273,7 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/4/1/espn-2-logo-png_seeklogo-49202.png"group-title="SPORTS",espn 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://espnpressroom.com/wp-content/uploads/1/2012/04/ESPN3-Logo.jpg"group-title="SPORTS",espn 3
-http://bo.ib3mix.com:8080/live/544717401591129601/4828498558606953/6115.ts
+http://190.97.183.101:8000/play/a06g
 #EXTINF:-1 tvg-logo="https://iili.io/gmTGy7wz.png"group-title="SPORTS",espn 4
 http://201.190.34.254:8001/play/a02y/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-5-logo-png_seeklogo-522715.png"group-title="SPORTS",espn 5
