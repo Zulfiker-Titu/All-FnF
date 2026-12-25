@@ -180,7 +180,8 @@ https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv_720/index.m3u8
 #https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
 #https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://greenbd.tv/uploads/settings/logo.png" group-title="BANGLA",Green TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/tracks-v1a1/mono.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/green_tv_hd_720/index.m3u8
+#https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/0yJSEU8PEw7Pt0DTH3lFAqRp_mkVsa315A_ap3eMDrn736S4V6x1-ZhOVY3bxo_SED48sIM64g=s160-c-k-c0x00ffffff-no-rj" group-title="BANGLA",Global TV
 https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd_720/index.m3u8 
 #http://116.204.149.16/globaltv/tracks-v1a1/mono.m3u8
