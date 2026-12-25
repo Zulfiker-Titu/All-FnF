@@ -248,7 +248,8 @@ https://streams.tangotv.in/RANG/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://rengonitv.com/wp-content/uploads/2024/08/cropped-download__1_-removebg-preview-2.png" group-title="Assamese",Rengoni
 https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/xiy-ceYwGgE81wpg3Tyri2ZTY9VQGczaxJUzWRsX6mFDWoic06NVwbgS2F9pnRwglJE4opWAiQ=s160-c-k-c0x00ffffff-no-rj" group-title="Assamese",Jonack
-https://cdn.pishow.tv/ott/live/10006/master.m3u8
+https://cdn.smartstream.video/smartstream-us/jonakk/jonakk/playlist.m3u8
+#https://cdn.pishow.tv/ott/live/10006/master.m3u8
 #EXTINF:-1 tvg-logo="https://pragnews.com/assets/images/general/default.png" group-title="Assamese",Prag News
 https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/MggiA53NIHzkawerQ15tBkGa4ieFk3PdG6qHDwTONq_zt2OL4tLyhGGqjdsomqNJ8oNEW0pHQds=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",NKTV Bangla
@@ -265,10 +266,8 @@ https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/playlist/amg01448-
 https://live.legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/jHUhb1QejiTl3NPJucn-uKFwwJevnwfnKB5jFUbKivpYm5aBHERsHLwRrwZlX9bzAtQHDxq0Mj4=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla", R Plus News 
 https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8 
-#EXTINF:-1 tvg-logo="https://sc-images-prod.s3.eu-central-1.amazonaws.com/logos/3bd2be53-c15c-4d69-9b31-372297a56b06_logo.jpg" group-title="SPORTS", tapmad Live (1) 
+#EXTINF:-1 tvg-logo="https://sc-images-prod.s3.eu-central-1.amazonaws.com/logos/3bd2be53-c15c-4d69-9b31-372297a56b06_logo.jpg" group-title="SPORTS", tapmad
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
-#EXTINF:-1 tvg-logo="https://sc-images-prod.s3.eu-central-1.amazonaws.com/logos/3bd2be53-c15c-4d69-9b31-372297a56b06_logo.jpg" group-title="SPORTS", tapmad Live (2) 
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/28/1/espn-logo-png_seeklogo-283139.png"group-title="SPORTS",espn
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/4/1/espn-2-logo-png_seeklogo-49202.png"group-title="SPORTS",espn 2
