@@ -21,7 +21,8 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u
 #https://drk6xq0vhn.gpcdn.net/live/zee_bangla_cinema_abr/index.m3u8
 #https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8 
 #EXTINF:-1 tvg-logo="https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=1920&q=75" group-title="BANGLA",BTV News
-https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
+#https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 #https://btv.hridoytv-channel.workers.dev/news.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/45/1/btv-bangladesh-television-logo-png_seeklogo-459657.png" group-title="BANGLA",BTV 
 https://drk6xq0vhn.gpcdn.net/hls/btv_720/index.m3u8
@@ -101,7 +102,7 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
 #https://playztv-apps.pages.dev/dbc-news/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/37/1/atn-news-logo-png_seeklogo-375970.png" group-title="BANGLA",ATN NEWS
-http://dvltv.cc:80/live/Bellal22/Bellal222/362.ts
+https://drk6xq0vhn.gpcdn.net/hls/atn_news_720/index.m3u8
 #https://playztv-apps.pages.dev/atn-news/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/31/1/atn-bangla-logo-png_seeklogo-314509.png"group-title="BANGLA",ATN Bangla 
 https://tvsen5.aynaott.com/xftyxmxymnmAF/tracks-v1a1/mono.ts.m3u8
