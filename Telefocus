@@ -243,6 +243,10 @@ https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/xiy-ceYwGgE81wpg3Tyri2ZTY9VQGczaxJUzWRsX6mFDWoic06NVwbgS2F9pnRwglJE4opWAiQ=s160-c-k-c0x00ffffff-no-rj" group-title="Assamese",Jonack
 https://cdn.smartstream.video/smartstream-us/jonakk/jonakk/playlist.m3u8
 #https://cdn.pishow.tv/ott/live/10006/master.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/xiy-ceYwGgE81wpg3Tyri2ZTY9VQGczaxJUzWRsX6mFDWoic06NVwbgS2F9pnRwglJE4opWAiQ=s160-c-k-c0x00ffffff-no-rj" group-title="Assamese",Ramdhenu
+
+
+https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/mpegts
 #EXTINF:-1 tvg-logo="https://pragnews.com/assets/images/general/default.png" group-title="Assamese",Prag News
 https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/MggiA53NIHzkawerQ15tBkGa4ieFk3PdG6qHDwTONq_zt2OL4tLyhGGqjdsomqNJ8oNEW0pHQds=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",NKTV Bangla
