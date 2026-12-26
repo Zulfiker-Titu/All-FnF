@@ -244,11 +244,12 @@ https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
 https://cdn.smartstream.video/smartstream-us/jonakk/jonakk/playlist.m3u8
 #https://cdn.pishow.tv/ott/live/10006/master.m3u8
 #EXTINF:-1 tvg-logo="https://ramdhenutv.com/wp-content/themes/ramdhenu/assets/img/footer-logo.png" group-title="Assamese",Ramdhenu
-
-
 https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/mpegts
 #EXTINF:-1 tvg-logo="https://pragnews.com/assets/images/general/default.png" group-title="Assamese",Prag News
 https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-logo="https://pragnews.com/assets/images/general/default.png" group-title="Assamese",dy365
+
+https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/MggiA53NIHzkawerQ15tBkGa4ieFk3PdG6qHDwTONq_zt2OL4tLyhGGqjdsomqNJ8oNEW0pHQds=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",NKTV Bangla
 https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 #EXTINF:-1 tvg-logo="https://ramdhenutv.com/wp-content/uploads/2026/12/newslive-bangla-logo.jpg" group-title="Indian-Bangla",News Live Bangla
