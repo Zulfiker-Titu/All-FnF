@@ -24,7 +24,8 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 #https://btv.hridoytv-channel.workers.dev/news.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/45/1/btv-bangladesh-television-logo-png_seeklogo-459657.png" group-title="BANGLA",BTV 
-https://bd-tv.sm-monirul-islam-rs.workers.dev/btv/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/btv_720/index.m3u8
+#https://bd-tv.sm-monirul-islam-rs.workers.dev/btv/index.m3u8
 #https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 #https://box.bbaria.net/BTV/tracks-v1a1/mono.m3u8
 #https://stream.ottplus.live/live/btv/index.m3u8
