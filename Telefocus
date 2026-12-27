@@ -228,7 +228,8 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 #https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AKedOLStHh2dnAyRzexuxwISlK8CPWNQb09Xr4tpYGBM=s900-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",Akash Aath 
 #http://live.balajibroadband.com:3500/live/698.m3u8
-https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8 
+https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/tracks-v1a1/mono.m3u8
+#https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg" group-title="Indian-Bangla", Enter 10 Bangla 
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8 
@@ -324,7 +325,8 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/18/1/ten-sports-logo-png_seeklogo-189992.png"group-title="SPORTS",Ten Sports HD 
 https://live.msnetworks.net/ten-sports/720p.m3u8
 #EXTINF:-145 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png" group-title="SPORTS",PTV Sports 
-http://103.16.24.4:8083/4.m3u8
+#http://103.16.24.4:8083/4.m3u8
+https://stm1.flussonicbd.com/04_Ptvsports_HD/tracks-v1a1/index.m3u8
 #https://s3.itcnbd.live/server-9/stream/cHR2LXNwb3J0cy1oZA.m3u8
 #http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f4/Fox_Cricket_Logo.png" group-title="SPORTS",FOX Cricket 501
