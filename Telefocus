@@ -270,7 +270,8 @@ https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://sc-images-prod.s3.eu-central-1.amazonaws.com/logos/3bd2be53-c15c-4d69-9b31-372297a56b06_logo.jpg" group-title="SPORTS", tapmad
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/28/1/espn-logo-png_seeklogo-283139.png"group-title="SPORTS",espn
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+https://tvsen7.aynaott.com/espn/tracks-v1a1/mono.ts.m3u8
+#http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/4/1/espn-2-logo-png_seeklogo-49202.png"group-title="SPORTS",espn 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://espnpressroom.com/wp-content/uploads/1/2012/04/ESPN3-Logo.jpg"group-title="SPORTS",espn 3
@@ -320,6 +321,8 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8
 #https://stream.ottplus.live/live/ten_5_hd_abr/live/ten_5_hd_720/chunks.m3u8 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/8LV8QDNs/Ten-Cricket.png"group-title="SPORTS",Ten Cricket HD 
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8LV8QDNs/Ten-Cricket.png"group-title="SPORTS",Ten Sports HD 
+https://live.msnetworks.net/ten-sports/720p.m3u8
 #EXTINF:-145 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png" group-title="SPORTS",PTV Sports 
 http://103.16.24.4:8083/4.m3u8
 #https://s3.itcnbd.live/server-9/stream/cHR2LXNwb3J0cy1oZA.m3u8
@@ -337,8 +340,11 @@ https://tvsen7.aynaott.com/foxsports1/index.m3u8
 https://tvsen7.aynaott.com/foxsports2/index.m3u8
 #EXTINF:-1 tvg-logo="https://iconlogovector.com/uploads/images/2025/03/lg-67d80052de144-TSN.webp" group-title="SPORTS", tsn
 https://tvsen7.aynaott.com/Sports3/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8LV8QDNs/Ten-Cricket.png"group-title="SPORTS",Cricket Gold 9
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/89c639380cad51673fb21749602db018/4.m3u8?vg_cp=true&channel_name=cricketgold&ads.partner=yupptv&ads.network_name=yupptv
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD (1)
-http://hottest.pub/live/83EX8RC/1WP2298/1228532.ts
+https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/tracks-v1a1/mono.ts.m3u8
+#http://hottest.pub/live/83EX8RC/1WP2298/1228532.ts
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD (2)
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b6e6af68abfff61033d70957f72c44f22ef37d027352c27169a4aea3efa31af4.png" group-title="SPORTS", Willow HD-2
