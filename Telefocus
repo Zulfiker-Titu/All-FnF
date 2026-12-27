@@ -161,7 +161,8 @@ https://drk6xq0vhn.gpcdn.net/hls/desh_tv_480/index.m3u8
 #https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
 #https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1/mono.m3u8 
 #EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/jjr5835pbth49tm/my_tv_bd.png" group-title="BANGLA",MY TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8 
+https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
+#https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8 
 #EXTINF:-1 tvg-logo="https://s6.gifyu.com/images/image87250d092deb08a2.png" group-title="BANGLA",Bangla TV 
 https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
 #https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
@@ -286,7 +287,8 @@ http://201.190.34.254:8001/play/a02s/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-7-logo-png_seeklogo-522718.png"group-title="SPORTS",espn 7
 http://190.97.183.101:8000/play/a06k
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports 1 
-http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
+https://starsportshindiii.pages.dev/720p.m3u8
+#http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 #https://s3.itcnbd.live/server-12/stream/Mg.m3u8
 #http://bdiptv.us:8880//live/rifat989/01722216989/43.ts 
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports-2
