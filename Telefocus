@@ -216,7 +216,7 @@ http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 #http://live.balajibroadband.com:3500/live/756.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/BanglaCinema.jpeg/revision/latest?cb=20191207094555" group-title="Indian-Bangla",Colors Bangla Cinema 
 #https://s3.itcnbd.live/server-12/stream/NDc.m3u8
-http://dvltv.cc:80//live/Bellal22/Bellal222/454.ts
+http://bdiptv.us:8880/rifat989/01722216989/3388
 #http://live.balajibroadband.com:3500/live/1657.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/kGjkSXFXCXCwi8ZZONEOJRK6-hOlOwjKdBJ-LNsE9L4DiGFdfm6w2gVznnPSRttwxziY6EeZtmU=s160-c-k-c0x00ffffff-no-rj" group-title="Indian-Bangla",Sun Bangla 
 http://premiumtvs.space:80//live/1Aoen7elp5/IgMJ60tmAa/3753.ts
@@ -289,7 +289,8 @@ http://201.190.34.254:8001/play/a02s/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/1/espn-7-logo-png_seeklogo-522718.png"group-title="SPORTS",espn 7
 http://190.97.183.101:8000/play/a06k
 #EXTINF:-1 tvg-logo="https://lamhas.com/wp-content/uploads/2022/06/3-1.png" group-title="SPORTS",Star Sports 1 
-https://starsportshindiii.pages.dev/720p.m3u8
+http://103.147.63.106:8181/hls/content/star_sports_1_hd.m3u8
+#https://starsportshindiii.pages.dev/720p.m3u8
 #http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 #https://s3.itcnbd.live/server-12/stream/Mg.m3u8
 #http://bdiptv.us:8880//live/rifat989/01722216989/43.ts 
