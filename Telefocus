@@ -100,7 +100,8 @@ https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/atn_news_720/index.m3u8
 #https://playztv-apps.pages.dev/atn-news/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/31/1/atn-bangla-logo-png_seeklogo-314509.png"group-title="BANGLA",ATN Bangla 
-https://tvsen5.aynaott.com/xftyxmxymnmAF/tracks-v1a1/mono.ts.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/atn_bangla_720/index.m3u8
+#https://tvsen5.aynaott.com/xftyxmxymnmAF/tracks-v1a1/mono.ts.m3u8
 #http://dvltv.cc:80//live/Bellal22/Bellal222/24589.ts
 #https://tvsen5.aynaott.com/atnbangla/index.m3u8
 #https://s3.itcnbd.live/server-12/stream/ODA.m3u8
@@ -149,7 +150,8 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8
 #https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/tracks-v1a1/mono.m3u8
 #https://box.bbaria.net/Channel9/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Gtvhd.png" group-title="BANGLA",GAZI TV
-https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/gazi_tv_hd_720/index.m3u8
+#https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8
 #https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8 
 #EXTINF:-1 tvg-logo="https://www.desh.tv/templates/desh-mob/images/logo.svg" group-title="BANGLA",Desh TV 
 https://drk6xq0vhn.gpcdn.net/hls/desh_tv_480/index.m3u8
