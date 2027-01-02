@@ -49,7 +49,7 @@ https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8
 #http://dvltv.cc:80//live/Bellal22/Bellal222/955.ts
 #https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (1)
-https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/mono.ts.m3u8
+https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
 #http://103.16.24.4:8083/14.m3u8
 #http://103.151.60.162:2122/play/a030/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/64/1/t-sports-logo-png_seeklogo-640172.png" group-title="Sports",T Sports (2)
@@ -142,7 +142,7 @@ https://drk6xq0vhn.gpcdn.net/hls/duronto_tv.m3u8
 #https://s3.itcnbd.live/server-9/stream/ZHVyb250by10di1oZA.m3u8
 #http://103.135.253.32:8080/DORONTU-TV/index.m3u8
 #https://trs1.aynaott.com/duronto/index.m3u8
-#EXTINF:-1 tvg-logo="https://visiontech.com.bd/wp-content/uploads/2020/10/Massranga-logo.jpg" group-title="BANGLA",Maasranga TV
+#EXTINF:-1 tvg-logo="https://maasranga.tv/wp-content/uploads/2023/11/cropped-Logo-for-website-1.jpg" group-title="BANGLA",Maasranga TV
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/53/1/channel-9-logo-png_seeklogo-532421.png" group-title="BANGLA",Channel 9 
 https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8
